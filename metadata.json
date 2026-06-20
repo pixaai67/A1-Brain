@@ -1,0 +1,8 @@
+{
+  "name": "A1 Brain Interface",
+  "description": "A fully interactive, voice-enabled AI assistant with a futuristic holographic interface powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
